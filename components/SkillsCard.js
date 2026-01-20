@@ -7,7 +7,6 @@ const SkillsCard = () => {
     "Java (Basic)",
     "React.JS",
     "Next.js",
-
     "Context API",
     "Redux",
     "SSR",
