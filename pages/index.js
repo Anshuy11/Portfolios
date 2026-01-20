@@ -25,13 +25,13 @@ export default function Home() {
 
         <title>
           {
-            "Anshu Yadav-Frontend Developer"
+            "Anshu Yadav-Frontend-focused full-stack Developer"
           }
         </title>
         <meta
           name="description"
           content={
-            "Frontend Developer with 2.8+ years of experience in building scalable React and Next.js apps. Experienced in frontend system design, including HLD, SSR/CSR strategies, Redux/Context-based state management, and lazy loading for performance."
+            "Frontend-focused full-stack Developer with 3+ years of experience designing and building scalable React, Next.js and Node.js applications with a focus on performance and clean architecture."
           }
         />
         <link rel="canonical" href="https://portfolios-dusky.vercel.app/" />
@@ -42,14 +42,14 @@ export default function Home() {
         <meta
           property="og:title"
           content={
-            "Anshu Yadav-Frontend Developer"
+            "Anshu Yadav-Frontend-focused full-stack Developer"
           }
         />
         <meta property="og:type" content="website" />
         <meta
           property="og:description"
           content={
-            "Frontend Developer with 2.8+ years of experience in building scalable React and Next.js apps. Experienced in frontend system design, including HLD, SSR/CSR strategies, Redux/Context-based state management, and lazy loading for performance."
+            "Frontend-focused full-stack Developer with 3+ years of experience designing and building scalable React, Next.js and Node.js applications with a focus on performance and clean architecture."
           }
         />
         <meta name="robots" content="max-image-preview:large"></meta>
@@ -72,18 +72,16 @@ export default function Home() {
           ref={aboutRef}
           className="leading-relaxed text-base sm:text-lg mt-4 section scroll-mt-64"
         >
-          Frontend Developer with{" "}
-          <span className="font-semibold ">2.7+ years</span> of experience
-          building scalable, high-performance React and Next.js applications.
+          Frontend-focused full-stack Developer with{" "}
+          <span className="font-semibold ">3+ years</span> of experience
+          building scalable, high-performance React, Next.js and Node.js applications.
           Proficient in creating{" "}
           <span className="font-medium text-blue-500">pixel-perfect UIs</span>,
           optimizing performance, and integrating modern APIs. Skilled in{" "}
           <span className="font-medium text-blue-500">
             SSR, Redux Toolkit, Context API
           </span>
-          , and Component Architecture. Passionate about solving complex UI
-          challenges and delivering{" "}
-          <span className="text-blue-500">seamless user experiences</span>.
+          , and Component Architecture.
         </p>
       </div>
 

@@ -3,20 +3,20 @@ import React from 'react'
 const ExperienceCard = () => {
      const JobDescription = [
     {
-      title: "Shobhit Infotech part of Shobhit Mediworld LLP",
+      title: "Shobhit Infotech Pvt Ltd",
       location: "Lucknow",
       year: "July 2024 - Present",
-      desc: "Built secure and efficient session-based storage to manage user data, safeguarding over 1,000 records and improving personalized data access by 25%. Integrated the Google Location API, reducing input time by 40% and increasing user engagement by 30%. Developed dual-theme interactive SaaS dashboards using React Context API, enhancing the user experience for more than 1,000 users. Also implemented a secure and seamless payment gateway integration to support smooth transactions.",
-      url: "https://www.shobhitmediworld.com/",
-      role: "Software Developer",
+      desc: "Designed and developed scalable, modular dashboards in Next.js (React) with dynamic data and role-based views for SaaS users. Enhanced session-based UX using sessionStorage to reduce redundant API calls and improve perceived performance, and integrated Google Location API to significantly speed up address entry while minimizing errors. Built a maintainable frontend architecture with Context API, Redux, and custom hooks, implemented Razorpay payment flows, and strengthened code quality with TypeScript and unit tests using Jest and React Testing Library.",
+      url: "https://www.shobhitinfotech.com/",
+      role: "Sr. Software Engineer",
     },
     {
       title: "SAS ONE",
       location: "Lucknow",
       year: "Jan 2023 - June 2024",
-      desc: "Integrated 5+ third-party and RESTful APIs, collaborating closely with backend teams to optimize performance and ensure seamless frontend-backend communication. Implemented secure authentication using OAuth, managing access for over 100,000 users across the web application. Engineered high-performance, mobile-friendly web stories using AMP pages, resulting in a 30% increase in mobile traffic and a 60% improvement in site speed (75+ mobile, 95+ desktop). Additionally, translated 20+ UI/UX mockups into responsive pages and developed a custom CMS for EducationTimes and TimesAscent, reducing content update time by 30% and enhancing user satisfaction.",
+      desc: "Integrated third-party and RESTful APIs to streamline frontend–backend communication and improve data handling efficiency. Implemented secure OAuth-based authentication supporting 100k+ users, and built AMP Web Stories and SSR, mobile-first pages with React (Next.js), achieving strong Core Web Vitals and Lighthouse scores. Collaborated on REST API design with pagination for optimized responses, and developed a custom CMS with WCAG-compliant, responsive components that enabled content teams to publish independently.",
       url: "https://www.sasone.in/",
-      role: "Software Developer",
+      role: "Software Engineer",
     },
   ];
   return (
