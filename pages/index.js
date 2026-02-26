@@ -72,7 +72,7 @@ export default function Home() {
           ref={aboutRef}
           className="leading-relaxed text-base sm:text-lg mt-4 section scroll-mt-64"
         >
-          Frontend-focused full-stack Developer with{" "}
+          Frontend Developer with{" "}
           <span className="font-semibold ">3+ years</span> of experience
           building scalable, high-performance React, Next.js and Node.js applications.
           Proficient in creating{" "}
